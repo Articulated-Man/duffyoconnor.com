@@ -1,0 +1,144 @@
+/* Blog 
+--------------------------------------------------- */  
+
+.post { 
+    padding: 15px 0 20px 0; 
+    position: relative;
+    font-size: 16px;
+    }
+    
+    @media (min-width : 1200px) { .post  { padding: 20px 0 25px 0; font-size: 18px; } } 
+    
+    .blog-post .post { padding: 0; }
+   
+.post:first-child { padding-top: 0; }  
+    
+.post h2 { 
+    font-size: 32px;
+    line-height: .9;
+    text-transform: none;
+    margin-bottom: 10px; 
+    }
+    
+    @media (min-width : 1200px) { .post h2 { font-size: 36px; } }  
+
+.post time {
+    font-size: 14px;
+    line-height: 1;
+    display: block;
+    color: #989898;
+    padding-bottom: 5px;
+    }  
+
+  
+.post .post-footer { 
+    margin-top: 15px; 
+    background: #f6f6f6;
+    position: relative;
+    padding: 10px;
+    min-height: 16px;
+    }
+  
+.post .tags {
+   font-size: 14px;
+   line-height: 1;
+   float: left;
+   }
+
+
+
+/* Addthis - Sharing
+------------------------------------ */ 
+  
+.post .share {
+    font-size: 12px;
+    line-height: 1;
+    font-family: 'trilogyicons';
+    content: attr(data-icon);
+    speak: none;
+		font-weight: normal;
+		font-variant: normal;
+		text-transform: none;
+		line-height: 1;
+    color: #1a3947; 
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;	
+    position: absolute;
+    top: 7px;
+    right: 7px;
+    width: 104px;
+    height: 22px;
+    }
+    
+    
+.post .share a {
+    color: white; 
+    background: rgba(48,106,153,.3);
+    -webkit-transition: all .5s ease-in-out;
+    -moz-transition:    all .5s ease-in-out;
+    -o-transition:      all .5s ease-in-out;
+    -ms-transition:     all .5s ease-in-out;
+    transition:         all .5s ease-in-out;
+    padding: 5px;
+    margin: 0 0 0 4px;
+    width: 12px;
+    height: 12px;
+    float: left;
+    }  
+    
+.post .share a:hover { background: rgba(48,106,153,1);}   
+
+.post .share a:active { background: rgba(0,49,88,1); }
+ 
+.post .share span {
+    display: none;
+    }  
+
+
+h3.archive { font-size: 18px; text-transform: uppercase; font-weight: 700;}
+
+
+
+
+
+/*  -------------- Youtube Video for the Blog  ---------------- */
+
+.post iframe,
+.post object {
+    width: 100%;
+    height: 330px; 
+    -webkit-transition: all .3s ease-in-out;
+    -moz-transition:    all .3s ease-in-out;
+    -o-transition:      all .3s ease-in-out;
+    -ms-transition:     all .3s ease-in-out;
+    transition:         all .3s ease-in-out;
+    }
+    
+    @media (min-width : 1200px) { .post iframe, .post object { height: 420px; }}
+    
+.blog-post .post iframe { width: 100%; height: 330px; }
+    
+    @media (min-width : 1200px) { .blog-post .post iframe { height: 420px; }}
+
+
+
+
+
+
+
+
+.post-headline { padding-top: 10px; } 
+
+.post-headline  time {
+    font-size: 11px;
+    line-height: 1;
+    margin-top: 3px;
+    display: block;
+    width: 15%;
+    float: left;
+    } 
+    
+    @media (max-width : 1370px) { .post-headline  time  { width: 20%; } } 
+
+.post-headline h4 { font-size: 16px; margin: 0 0 5px 0;  }
+

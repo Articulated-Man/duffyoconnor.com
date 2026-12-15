@@ -1,0 +1,103 @@
+nav#main { 
+    width: 100%;  
+    background: #9c9c80;
+    text-align: center;
+    }
+    
+nav#main ul { 
+    width: 970px;
+    list-style: none;
+    margin: auto;
+    }
+   
+nav#main ul li {
+    float: left; 
+    position: relative;
+    display: inline-block;
+    padding: 0; } 
+    
+
+   
+nav#main ul li a {
+    height: 13px;
+    padding: 10px 13px;
+    font-size: 13px;
+    line-height: 1;
+    background: #9c9c80;
+    color: white;
+    text-transform: uppercase;      
+    display: inline-block;
+    -webkit-transition: all .35s ease-in-out;
+    -moz-transition:    all .35s ease-in-out;
+    -o-transition:      all .35s ease-in-out;
+    -ms-transition:     all .35s ease-in-out;
+    transition:         all .35s ease-in-out; 
+    }
+   
+.ie nav#main ul li a { padding: 10px 8px; }
+
+nav#main ul li.active a { 
+    background: #5e5e49;
+    }
+
+nav#main ul li a:hover { background: #838368; }
+
+nav#main ul li a:active { 
+    background: #5e5e49;
+    box-shadow:         inset 1.5px 1.5px 3.5px rgba(0, 0, 0, 0.25);       
+    -moz-box-shadow:    inset 1.5px 1.5px 3.5px rgba(0, 0, 0, 0.25);
+    -webkit-box-shadow: inset 1.5px 1.5px 3.5px rgba(0, 0, 0, 0.25);
+    }
+    
+
+
+
+
+
+
+/* ---- Feed Controls ---- */   
+
+.feed ul {
+    list-style: none;
+    position: absolute;
+    right: 0;
+    top: 12px; 
+    margin: 0;
+    }
+      
+.feed li { 
+   width: 10px; 
+   display: block;
+   margin-right: 5px;
+   float: left; }
+.feed li:last-child { margin-right: 0; }
+
+   .feed li a { 
+      background-color: #00aec5;
+      height: 10px;
+      display: block;
+      position: relative;
+      -moz-border-radius:       5px;
+         -webkit-border-radius: 5px;
+      	border-radius:         5px; 
+      -webkit-transition: all .3s ease-in-out;
+      	-moz-transition: all .3s ease-in-out;
+   		-o-transition:   all .3s ease-in-out;
+   		-ms-transition:  all .3s ease-in-out;
+   		transition:      all .3s ease-in-out; }
+   .feed li:hover a { 
+      background-color: #eb6e1f;
+      -moz-box-shadow:       0 1px 1px rgba(0,0,0,.3);
+         -webkit-box-shadow: 0 1px 1px rgba(0,0,0,.3);
+         box-shadow:         0 1px 1px rgba(0,0,0,.3); }
+   .feed li:active a { 
+      background-color: #eb6e1f;
+      -moz-box-shadow:       inset 0 1px 1px rgba(0,0,0,.3);
+         -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.3);
+         box-shadow:         inset 0 1px 1px rgba(0,0,0,.3); }
+   .feed li.ui-tabs-active a { 
+      background-color: #8c9ca3;
+      -moz-box-shadow:       inset 0 1px 2px rgba(0,0,0,.3);
+         -webkit-box-shadow: inset 0 1px 2px rgba(0,0,0,.3);
+         box-shadow:         inset 0 1px 2px rgba(0,0,0,.3); }         
+         

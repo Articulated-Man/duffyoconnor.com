@@ -1,0 +1,163 @@
+body#home #logo {
+    position: relative;
+    }
+    
+    
+/*----- Navigation  -----*/
+
+#home #logo {
+    top: 0;
+    }
+
+
+/*----- Navigation  -----*/
+
+#home nav#main { 
+    width: 260px;
+    padding-bottom: 20px 0 50px 0;
+    background: transparent;
+    margin: auto;
+    }
+    
+    
+    /*@media (min-height : 620px) { 
+        #home #main { 
+                position: absolute;
+                bottom: 0;
+                left: 50%;
+                margin-left: -95px;
+                padding-bottom: 50px;
+                } }*/
+    
+#home nav#main ul { 
+    width: 260px;
+    list-style: none; 
+    }  
+   
+#home nav#main ul li {
+    padding: 0 5px 0 0; 
+    } 
+    
+#home nav#main ul li a {
+    padding: 10px;
+    -moz-border-radius:    6px;
+    -webkit-border-radius: 6px;
+    border-radius:         6px; 
+    }
+   
+
+
+/*----- Content Block  -----*/
+
+#home #content { 
+    padding: 40px 0 80px 0;
+    margin: auto;
+    }
+
+    /* @media (min-height : 620px) { 
+        #home #content { 
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            margin: 0 0 0 -480px;
+            padding: 0 0 80px 0;
+            } } */
+    
+    
+/*----- Media Banners -----*/
+
+#content article a {
+   background-color: #dae0e2; 
+   background-repeat: no-repeat;
+   background-position: center center;
+   background-size:            cover !important;
+      -webkit-background-size: cover !important;
+      -moz-background-size:    cover !important;
+  	-o-background-size:      cover !important;   
+   width: 300px;
+   height: 175px;
+   float: left;
+   overflow: hidden;
+   border: 1px solid #fff;
+   -moz-border-radius:       6px;
+      -webkit-border-radius: 6px;
+      border-radius:         6px;
+   margin: 0 22px 20px 0;
+
+   position: relative;
+   display: block;
+   -webkit-transition: all .35s ease-in-out;
+      -moz-transition: all .35s ease-in-out;
+   	-o-transition:   all .35s ease-in-out;
+		-ms-transition:  all .35s ease-in-out;
+		transition:      all .35s ease-in-out; }
+    
+#content article:nth-child(3) a,
+#content article:nth-child(6) a,
+#content article:nth-child(9) a,
+#content article:nth-child(12) a,
+#content article:nth-child(15) a,
+#content article:nth-child(18) a { margin-right: 0; }   
+
+#content article a:hover { 
+   border: 1px solid #acbbc0;
+   -moz-box-shadow:       0 1px 2px rgba(0,0,0,.15);
+      -webkit-box-shadow: 0 1px 2px rgba(0,0,0,.15);
+      box-shadow:         0 1px 2px rgba(0,0,0,.15); }
+      
+#content article a:active {
+   -moz-box-shadow:       inset 1px 2px 2px rgba(0,0,0,.3);
+      -webkit-box-shadow: inset 1px 2px 2px rgba(0,0,0,.3);
+      box-shadow:         inset 1px 2px 2px rgba(0,0,0,.3); }
+ 
+#content article .text { 
+    background: rgba(156,156,128,.90);
+    width: 270px;
+    padding: 12px 15px;
+    display: block;
+    position : absolute;
+    left: 0;
+    top: 133px; 
+    -webkit-transition: all .35s ease-in-out;
+    -moz-transition: all .35s ease-in-out;
+    -o-transition:   all .35s ease-in-out;
+    -ms-transition:  all .35s ease-in-out;
+    transition:      all .35s ease-in-out; }
+    
+#content article a:hover .text { 
+   background: rgba(255,255,255,.85);
+   top: 70px; 
+   height: 105px;
+   }
+
+#content article a h2 { 
+    color: white;
+    margin-bottom: 10px;
+    line-height:1;
+    -webkit-transition: color .35s ease-in-out;
+    -moz-transition: color .35s ease-in-out;
+    -o-transition:   color .35s ease-in-out;
+    -ms-transition:  color .35s ease-in-out;
+    transition:      color .35s ease-in-out; } 
+
+#content article a:hover h2 { color: #5e5e49; } 
+
+#content article a h3 { 
+    color: white;
+    margin-bottom: 0;
+    font-size: 14px;
+    -webkit-transition: color .35s ease-in-out;
+    -moz-transition: color .35s ease-in-out;
+    -o-transition:   color .35s ease-in-out;
+    -ms-transition:  color .35s ease-in-out;
+    transition:      color .35s ease-in-out; } 
+
+#content article a:hover h3 { color: #838368; } 
+
+#content article a p {
+   color: #fff;
+   font-size: 11px;
+   line-height: 1.2;
+   margin: 0; }  
+   
+#content article a:hover p { color: #6c797f; }  
